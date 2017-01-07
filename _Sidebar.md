@@ -13,7 +13,7 @@
 * [Low-Level API](https://github.com/adzialocha/osc-js/wiki/Low-Level-API)
 
 **Examples**
-* Node.js Server
-* Max for Live
-* PureData / MaxMSP
-* Electron
+* [Node.js Server](https://github.com/adzialocha/osc-js/wiki/Node.js-Server)
+* [Max for Live](https://github.com/adzialocha/osc-js/wiki/Max-for-Live)
+* [PureData / MaxMSP](https://github.com/adzialocha/osc-js/wiki/PureData-&-MaxMSP)
+* [Electron](https://github.com/adzialocha/osc-js/wiki/Electron)
