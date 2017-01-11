@@ -29,7 +29,7 @@ export default class MyPlugin {
     /** @type {object} options
      * @private
      */
-    this.options = mergeOptions({}, customOptions)
+    this.options = Object.assign({}, defaultOptions, customOptions)
  
     /**
      * @type {number} socketStatus
@@ -67,7 +67,7 @@ export default class MyPlugin {
    * @param {object} [customOptions] Custom options
    */
   open(customOptions) {
-    const options = mergeOptions(this.options, customOptions)
+    const options = Object.assign({}, this.options, customOptions)
     // this.notify('open')
   }
  
@@ -85,7 +85,7 @@ export default class MyPlugin {
    * @param {object} [customOptions] Custom options
    */
   send(binary, customOptions) {
-    const options = mergeOptions(this.options, customOptions)
+    const options = Object.assign({}, this.options, customOptions)
   }
 }
 ```
