@@ -29,7 +29,7 @@ The options can be passed on inside the `constructor` or `open` method (see exam
 }
 ```
 
-### Example
+### Examples
 
 ```js
 const plugin = new OSC.WebsocketClientPlugin({ port: 9912 })
