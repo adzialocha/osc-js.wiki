@@ -9,6 +9,8 @@ osc.open() // start server on port 8080
 
 ### Options
 
+The options can be passed on inside the constructor or `open` method (see example below).
+
 ```js
 {
   host: 'localhost',    // @param {string} Hostname of WebSocket server
@@ -19,9 +21,8 @@ osc.open() // start server on port 8080
 ### Example
 
 ```js
-const plugin = new OSC.WebsocketServerPlugin({ port: 9912 })
-const osc = new OSC({ plugin: plugin })
-osc.open()
+const osc = new OSC({ plugin: new OSC.WebsocketServerPlugin() })
+osc.open({ port: 9912 })
 ```
 
 ### Further reading
