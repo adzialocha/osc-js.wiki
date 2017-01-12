@@ -26,7 +26,7 @@ The options can be passed on inside the `constructor`. The `open` or `send` mess
 }
 ```
 
-### Example
+### Examples
 
 ```js
 const options = {
