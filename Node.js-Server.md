@@ -34,12 +34,12 @@ const options = { send: { port: 11245 } }
 const osc = new OSC({ plugin: new OSC.DatagramPlugin(options) })
 
 osc.on('open', () => {
+  osc.send(new OSC.Message('/hello'), { port: 9002 }) // send only this message to `localhost:9002`
+
   setInterval(() => {
      osc.send(new OSC.Message('/response', Math.random())) // send these messages to `localhost:11245`
   }, 1000)
 })
 
 osc.open({ port: 9912 }) // bind socket to localhost:9912
-
-osc.send(new OSC.Message('/test'), { port: 9002 }) // send only this message to `localhost:9002`
 ```
