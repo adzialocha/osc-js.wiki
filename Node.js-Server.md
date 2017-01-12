@@ -1,4 +1,4 @@
-### Websocket Server Example
+### WebSocket server example
 
 This opens a WebSocket Server reachable on address `ws://localhost:9912`. You can parallely write an browser application now to send OSC data back and forth between clients and server.
 
