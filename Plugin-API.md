@@ -1,5 +1,9 @@
 Check the current implementations of osc-js's default plugins: https://github.com/adzialocha/osc-js/tree/master/src/plugin.
 
+### The notify method and EventHandler
+
+There will be more information here soon. Please read the source documentation in the meanwhile: https://doc.esdoc.org/github.com/adzialocha/osc-js/class/src/events.js~EventHandler.html
+
 ### Starter template
 
 This is a starter template for an osc-js plugin:
