@@ -4,6 +4,14 @@ Check the current implementations of osc-js's default plugins: https://github.co
 
 Please read the source documentation on the [notify](https://doc.esdoc.org/github.com/adzialocha/osc-js/class/src/events.js~EventHandler.html#instance-method-notify) method.
 
+```js
+// example of notify method
+const socket = dgram.createSocket('udp4')
+socket.on('message', (message) => {
+  this.notify(message)
+})
+```
+
 ### Starter template
 
 This is a starter template for an osc-js plugin:
