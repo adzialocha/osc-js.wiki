@@ -25,7 +25,7 @@ The options can be passed on inside the `constructor`. The `open` or `send` mess
   },
   wsServer: {
     host: 'localhost',    // @param {string} Hostname of WebSocket server
-    port: 41235           // @param {number} Port of WebSocket server
+    port: 8080            // @param {number} Port of WebSocket server
   }
 }
 ```
