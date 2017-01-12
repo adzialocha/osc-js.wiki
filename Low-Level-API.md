@@ -16,5 +16,3 @@ console.log(msg.args)
 ### Further Reading
 
 - **Documentation:** Read about the [Message](https://doc.esdoc.org/github.com/adzialocha/osc-js/file/src/message.js.html) class or [Bundle](https://doc.esdoc.org/github.com/adzialocha/osc-js/class/src/bundle.js~Bundle.html) class.
-
-https://doc.esdoc.org/github.com/adzialocha/osc-js/class/src/message.js~Message.html
