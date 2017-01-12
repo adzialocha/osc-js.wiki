@@ -20,6 +20,10 @@ It defaults to `ws://localhost:8080` for connecting to a WebSocket server.
 
 ### Options
 
+### Options
+
+The options can be passed on inside the `constructor` or `open` method (see example below).
+
 ```js
 {
   host: 'localhost',    // @param {string} Hostname of WebSocket server
@@ -32,6 +36,13 @@ It defaults to `ws://localhost:8080` for connecting to a WebSocket server.
 ```js
 const plugin = new OSC.WebsocketClientPlugin({ port: 9912 })
 const osc = new OSC({ plugin: plugin })
+osc.open()
+```
+
+```js
+// recommended approach
+const osc = new OSC() // defaults to WebsocketClientPlugin
+osc.open({ port: 9912 })
 ```
 
 ### Further reading
