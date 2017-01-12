@@ -47,7 +47,7 @@ osc.open()
 const osc = new OSC({ plugin: new OSC.BridgePlugin() })
 osc.open()
 
-osc.send(new OSC.Message('/test'), { receiver: 'udp }) // send only this message to udp client
+osc.send(new OSC.Message('/test'), { receiver: 'udp' }) // send only this message to udp client
 ```
 
 ### Further reading
