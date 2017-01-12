@@ -27,7 +27,7 @@ osc.open() // start server
 
 ### Bridge Server Example
 
-This method is useful for building a link between Webapplications inside the browser and other applications who are not capable of WebSocket networking (for example like Max/MSP). With the help of a "bridge" inbetween the the browser and the other software it is possible to communicate.
+This method is useful for building a link between applications inside the browser and other applications who are not capable of WebSocket networking (for example like Max/MSP). With the help of a WebSocket/UDP "bridge" inbetween the the browser this can be made possible.
 
 1. Write a simple webpage. The library will use a WebSocket client by default.
 
