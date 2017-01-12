@@ -1,4 +1,8 @@
-Defaults to `localhost:8080` for connecting to a Websocket server. This is the default plugin. Read more about it [here](https://doc.esdoc.org/github.com/adzialocha/osc-js/class/src/plugin/wsclient.js~WebsocketClientPlugin.html).
+### Basic setup
+
+The `WebsocketClientPlugin` is the default plugin of osc-js. Usally you dont have to mention it explicitly, except when you need custom configuration.
+
+It defaults to `ws://localhost:8080` for connecting to a WebSocket server.
 
 ```html
 <button id="send">Send Message</button>
@@ -13,3 +17,7 @@ Defaults to `localhost:8080` for connecting to a Websocket server. This is the d
   });
 </script>
 ```
+
+### Further reading
+
+- **Documentation:** Read about the `WebsocketClientPlugin` class [here](https://doc.esdoc.org/github.com/adzialocha/osc-js/class/src/plugin/wsclient.js~WebsocketClientPlugin.html).
