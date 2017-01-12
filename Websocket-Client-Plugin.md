@@ -20,8 +20,6 @@ It defaults to `ws://localhost:8080` for connecting to a WebSocket server.
 
 ### Options
 
-### Options
-
 The options can be passed on inside the `constructor` or `open` method (see example below).
 
 ```js
