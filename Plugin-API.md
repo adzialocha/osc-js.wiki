@@ -1,4 +1,4 @@
-This is a starter template for an osc-js plugin:
+This is a starter template for an osc-js plugin (you can read more about it here soon):
 
 ```js
 /**
