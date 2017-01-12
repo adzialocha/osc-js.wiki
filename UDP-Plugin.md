@@ -48,7 +48,8 @@ osc.open({ port: 9912 })
 const osc = new OSC({ plugin: new OSC.DatagramPlugin() })
 osc.open({ port: 9912 })
 
-osc.send(new OSC.Message('/test'), { port: 9002 }) // send only this message to `localhost:9002`
+// send only this message to `localhost:9002`
+osc.send(new OSC.Message('/test'), { port: 9002 })
 ```
 
 ### Further reading
