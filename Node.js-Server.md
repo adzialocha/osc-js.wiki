@@ -24,3 +24,22 @@ osc.on('open', () => {
 
 osc.open() // start server
 ```
+
+### UDP Server example
+
+```js
+const OSC = require('osc-js')
+
+const options = { send: { port: 11245 } }
+const osc = new OSC({ plugin: new OSC.DatagramPlugin(options) })
+
+osc.on('open', () => {
+  setInterval(() => {
+     osc.send(new OSC.Message('/response', Math.random())) // send these messages to `localhost:11245`
+  }, 1000)
+})
+
+osc.open({ port: 9912 }) // bind socket to localhost:9912
+
+osc.send(new OSC.Message('/test'), { port: 9002 }) // send only this message to `localhost:9002`
+```
