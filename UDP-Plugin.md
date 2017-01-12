@@ -21,7 +21,7 @@ The options can be passed on inside the `constructor`. The `open` or `send` mess
   },
   send: {
     host: 'localhost',    // @param {string} Hostname of udp client for messaging
-    port: 41235,          // @param {number} Port of udp client for messaging
+    port: 41235           // @param {number} Port of udp client for messaging
   }
 }
 ```
