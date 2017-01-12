@@ -18,6 +18,22 @@ It defaults to `ws://localhost:8080` for connecting to a WebSocket server.
 </script>
 ```
 
+### Options
+
+```js
+{
+  host: 'localhost',    // @param {string} Hostname of WebSocket server
+  port: 8080            // @param {number} Port of WebSocket server
+}
+```
+
+### Example
+
+```js
+const plugin = new OSC.WebsocketClientPlugin({ port: 9912 })
+const osc = new OSC({ plugin: plugin })
+```
+
 ### Further reading
 
 - **Documentation:** Read about the `WebsocketClientPlugin` class [here](https://doc.esdoc.org/github.com/adzialocha/osc-js/class/src/plugin/wsclient.js~WebsocketClientPlugin.html).
