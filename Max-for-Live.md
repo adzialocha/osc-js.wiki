@@ -1,36 +1,5 @@
-### Bridge Server Example
+Together with the [Bridge Plugin](https://github.com/adzialocha/osc-js/wiki/PureData-&-MaxMSP) and a special *Max for live* component it is possible to receive OSC data from browser applications (for example from the internet) and use it to change parameters in your Ableton Live project.
 
-This method is useful for building a link between applications inside the browser and other applications who are not capable of WebSocket networking (for example like Max/MSP). With the help of a WebSocket/UDP "bridge" inbetween the the browser this can be made possible.
+This component consists of a simple [udpreceive] object which then passes over the data to one of the `Live API` objects in Max/MSP.
 
-1. Write a simple webpage. The library will use a WebSocket client by default.
-
-  ```html
-  <button id="send">Send Message</button>
-  <script type="text/javascript" src="dist/osc.min.js"></script>
-  <script type="text/javascript">
-    var osc = new OSC();
-    osc.open(); // connect by default to ws://localhost:8080
-
-    document.getElementById('send').addEventListener('click', function() {
-      var message = new OSC.Message('/test/random', Math.random());
-      osc.send(message);
-    });
-  </script>
-  ```
-
-2. Write a Node app (the "bridge" between your UDP and WebSocket clients).
-
-  ```js
-  const OSC = require('osc-js')
-
-  const config = { udpClient: { port: 9129 } }
-  const osc = new OSC({ plugin: new OSC.BridgePlugin(config) })
-
-  osc.open() // start a WebSocket server on port 8080
-  ```
-
-3. Create your Max/MSP patch (or PD, or SuperCollider or whatever you need).
-
-  ```
-  [udpreceive 9129] // incoming '/test/random' messages with random number
-  ```
+Please read more about the `Live API` [here](https://docs.cycling74.com/max5/refpages/m4l-ref/m4l_live_api_overview.html) or check out this [tutorial](https://help.ableton.com/hc/en-us/articles/209071389-Controlling-Live-with-Max-for-Live-Lesson-1).
