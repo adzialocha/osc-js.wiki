@@ -9,7 +9,7 @@ osc.open() // start server on port 8080
 
 ### Options
 
-The options can be passed on inside the constructor or `open` method (see example below).
+The options can be passed on inside the `constructor` or `open` method (see example below).
 
 ```js
 {
