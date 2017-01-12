@@ -1,4 +1,8 @@
-This is a starter template for an osc-js plugin (you can read more about it here soon):
+Check the current implementations of osc-js's default plugins: https://github.com/adzialocha/osc-js/tree/master/src/plugin.
+
+### Starter template
+
+This is a starter template for an osc-js plugin:
 
 ```js
 /**
