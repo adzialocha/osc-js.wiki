@@ -25,7 +25,7 @@ osc.on('open', () => {
 osc.open() // start server
 ```
 
-### UDP Server example
+### UDP server example
 
 ```js
 const OSC = require('osc-js')
