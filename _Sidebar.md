@@ -1,6 +1,7 @@
 **Getting started**
 * [Home](https://github.com/adzialocha/osc-js/wiki)
 * [Basic Usage](https://github.com/adzialocha/osc-js/wiki/Basic-Usage)
+* [Webpack Bundling](https://github.com/adzialocha/osc-js/wiki/Webpack-Bundling)
 
 **Plugins**
 * [WebSocket Client](https://github.com/adzialocha/osc-js/wiki/Websocket-Client-Plugin)
