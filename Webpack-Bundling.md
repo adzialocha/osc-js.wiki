@@ -17,7 +17,7 @@ resolve: {
 
 ### Plugin usage
 
-`WebsocketBrowserPlugin` is used as a default when selecting `osc.browser.js` for your Webpack project. Make sure to address it explicitly when working with custom configurations. Example:
+`WebsocketBrowserPlugin` is used as a default when selecting `osc.browser.js` for your Webpack project. Make sure to address it explicitly when working with custom configurations - for example:
 
 ```js
 const osc = new OSC()
