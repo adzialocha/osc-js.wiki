@@ -17,7 +17,7 @@ resolve: {
 
 ### Plugin usage
 
-`WebsocketBrowserPlugin` is used as a [default](https://github.com/adzialocha/osc-js/blob/master/entry/osc.browser.js#L6) when selecting `osc.browser.js` for your Webpack project. Other plugins as `WebsocketClientPlugin` will *not work* when using that file. Make sure to you use it explicitly when working with custom plugin configurations - for example:
+`WebsocketBrowserPlugin` is used as a [default](https://github.com/adzialocha/osc-js/blob/master/entry/osc.browser.js#L6) when selecting `osc.browser.js` for your Webpack project. Other plugins as `WebsocketClientPlugin` will *not work* when using that file. Make sure to you use `WebsocketBrowserPlugin` explicitly when overriding the default - for example:
 
 ```js
 const osc = new OSC()
