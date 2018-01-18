@@ -29,3 +29,7 @@ const plugin = new OSC.WebsocketBrowserPlugin({
 
 osc.open({ plugin })
 ```
+
+### Example project
+
+See [https://github.com/adzialocha/osc-js-webpack-example](https://github.com/adzialocha/osc-js-webpack-example) for a simple example project with webpack and osc-js.
