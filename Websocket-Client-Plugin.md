@@ -6,7 +6,7 @@ It defaults to `ws://localhost:8080` for connecting to a WebSocket server.
 
 ```html
 <button id="send">Send Message</button>
-<script type="text/javascript" src="dist/osc.min.js"></script>
+<script type="text/javascript" src="lib/osc.min.js"></script>
 <script type="text/javascript">
   var osc = new OSC();
   osc.open(); // connect by default to ws://localhost:8080
