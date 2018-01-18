@@ -1,8 +1,8 @@
 ## Installation
 
-osc-js is a library which can be used in different JavaScript contexts, like Node.js, Webbrowsers, Chrome Apps, Electron apps etc. The recommended way for installation is to use a dependency management tool like [bower](https://bower.io) or [npm](https://www.npmjs.com) to add osc-js to your project.
+osc-js is a library which can be used in different JavaScript contexts, like Node.js, Webbrowsers, Chrome Apps, Electron apps etc. The recommended way for installation is to use a dependency management tool like [npm](https://www.npmjs.com) to add osc-js to your project.
 
-Add the library to your page with `<script src="bower_components/osc-js/dist/osc.min.js"></script>` or require it via `const OSC = require('osc-js').`
+Add the library to your page with `<script src="node_modules/osc-js/lib/osc.min.js"></script>` or better require it via `const OSC = require('osc-js')`. Check [this](https://github.com/adzialocha/osc-js-webpack-example) example for how to setup a project with *webpack* and *osc-js*.
 
 ## Create an OSC instance
 
