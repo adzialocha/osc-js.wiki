@@ -10,7 +10,7 @@ const osc = new OSC({ plugin: plugin })
 
 // listen for invoing messages
 
-osc.on('/test', (message) => {
+osc.on('/test', message => {
   console.log(message.args)
 })
 
