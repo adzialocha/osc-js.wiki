@@ -132,7 +132,7 @@ osc.send(bundle);
 A listener can be defined with the `on` method, specifing an OSC address to listen to and a function callback when a message with this address was received.
 
 ```js
-osc.on('/test', (message) => {
+osc.on('/test', message => {
 	console.log(message.args); // prints the message arguments
 });
 ```
@@ -141,9 +141,13 @@ The listener makes use of pattern matching for incoming messages.
 
 ```js
 // server sends to address /in!trument/*, on client-side these will be called:
-osc.on('/instrument/1', (message) => { });
-osc.on('/instrument/2', (message) => { });
-osc.on('/instrument/3', (message) => { });
+osc.on('/instrument/1', message => { });
+osc.on('/instrument/2', message => { });
+osc.on('/instrument/3', message => { });
+
+// server sends to address /foo/bar, on client-side these will be called:
+osc.on('*', message => { });
+osc.on('/{foo,baz}/*', message => { });
 ```
 
 ## Status changes
