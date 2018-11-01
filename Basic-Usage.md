@@ -181,11 +181,11 @@ if (osc.status() === OSC.STATUS.IS_OPEN) {
 }
 
 // possible states are:
-// IS_NOT_INITIALIZED,
-// IS_CONNECTING,
-// IS_OPEN,
-// IS_CLOSING,
-// IS_CLOSED,
+// IS_NOT_INITIALIZED
+// IS_CONNECTING
+// IS_OPEN
+// IS_CLOSING
+// IS_CLOSED
 ```
 
 ## Close connection
