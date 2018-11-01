@@ -7,7 +7,7 @@ Please read the source documentation on the [notify](https://doc.esdoc.org/githu
 ```js
 // example of notify method
 const socket = dgram.createSocket('udp4')
-socket.on('message', (message) => {
+socket.on('message', message => {
   this.notify(message)
 })
 ```
