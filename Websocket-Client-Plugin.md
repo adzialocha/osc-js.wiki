@@ -11,7 +11,7 @@ It defaults to `ws://localhost:8080` for connecting to a WebSocket server.
   var osc = new OSC();
   osc.open(); // connect by default to ws://localhost:8080
 
-  document.getElementById('send').addEventListener('click', function() {
+  document.getElementById('send').addEventListener('click', () => {
     var message = new OSC.Message('/test/random', Math.random());
     osc.send(message);
   });
