@@ -1,1 +1,1 @@
-As an example, please check out `kubismus`, an experimental OSC editor built with `electron`, `react`, `redux` and `osc-js`: https://github.com/adzialocha/kubismus
+As an example, please check out [kubismus](https://github.com/adzialocha/kubismus), an experimental OSC editor built with `electron`, `react`, `redux` and `osc-js`.
