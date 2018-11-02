@@ -16,3 +16,4 @@
 * [Node.js Server](https://github.com/adzialocha/osc-js/wiki/Node.js-Server)
 * [PureData / MaxMSP](https://github.com/adzialocha/osc-js/wiki/PureData-&-MaxMSP)
 * [Max for Live](https://github.com/adzialocha/osc-js/wiki/Max-for-Live)
+* [Electron](https://github.com/adzialocha/osc-js/wiki/Electron)
