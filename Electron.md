@@ -1,0 +1,1 @@
+As an example, please check out `kubismus`, an experimental OSC editor built with `electron` and `osc-js`: https://github.com/adzialocha/kubismus
