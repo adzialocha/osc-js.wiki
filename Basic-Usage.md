@@ -77,7 +77,7 @@ Use the `add` method to add more arguments after construction.
 
 ```js
 message.add('hello world');
-message.add(new Uint8Array([11, 44, 31]))
+message.add(new Uint8Array([11, 44, 31]));
 ```
 
 **Custom send options**
@@ -133,7 +133,7 @@ A listener can be defined with the `on` method, specifing an OSC address to list
 
 ```js
 osc.on('/test', message => {
-	console.log(message.args); // prints the message arguments
+  console.log(message.args); // prints the message arguments
 });
 ```
 
@@ -191,5 +191,5 @@ if (osc.status() === OSC.STATUS.IS_OPEN) {
 ## Close connection
 
 ```js
-osc.close()
+osc.close();
 ```
