@@ -150,6 +150,16 @@ osc.on('*', message => { });
 osc.on('/{foo,baz}/*', message => { });
 ```
 
+Receive remote address information to find out from where the message came from:
+
+```js
+osc.on('/instrument/*', (message, rinfo) => {
+   console.log(rinfo)
+})
+```
+
+More information about `rinfo`: https://nodejs.org/api/dgram.html#dgram_event_message
+
 ## Status changes
 
 Listen to status changes of the plugin.
