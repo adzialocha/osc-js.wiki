@@ -1,7 +1,7 @@
 **Getting started**
 * [Home](https://github.com/adzialocha/osc-js/wiki)
 * [Basic Usage](https://github.com/adzialocha/osc-js/wiki/Basic-Usage)
-* [Extended Argument Types]()
+* [Standard and extended Argument Types](https://github.com/adzialocha/osc-js/wiki/Extended-Argument-Types)
 
 **Plugins**
 * [WebSocket Client](https://github.com/adzialocha/osc-js/wiki/Websocket-Client-Plugin)
