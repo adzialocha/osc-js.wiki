@@ -1,4 +1,4 @@
-`osc-js` supports standard and extended (non-standard) argument types since version `2.2.0`:
+`osc-js` supports standard and extended (non-standard) argument types since version `2.3.0`:
 
 - `i` - int32
 - `f` - float32
